@@ -1,6 +1,6 @@
 # WEEK 1 - Core Learnings & Notes
 
-This section contains my notes on the 11 topics studied during Sprint 1:
+This section contains my notes on the 11 topics studied during week 1:
 
 - [Hardware Concurrency and AI Systems Notes.pdf](./Hardware%20Concurrency%20and%20AI%20Systems%20Notes.pdf)
 
