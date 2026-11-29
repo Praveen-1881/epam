@@ -1,13 +1,26 @@
 # EPAM Training Tasks
 
-Repository to store notes, research, and task submissions for the EPAM training program.
+A centralized repository documenting learning progress, technical research, assignments, and study materials throughout the EPAM training program.
 
-All assignments and learning notes are organized into weekly folders in PDF format for easy access and reference.
+## Learning Progress
 
-## Folder Structure
+| Week | Focus Area | Topics |
+|---|---|---:|
+| Week 1 | Core Software Engineering & AI Fundamentals | 11 |
+| Week 2 | Advanced AI & Software Engineering | 9 |
+| Week 3 | Upcoming Learning Activities | — |
 
-- **Week 1/**: Core software engineering, hardware concurrency, memory barriers, Python runtime, and AI fundamentals.
-- **Week 2/**: Advanced AI concepts, agent architecture, MCP, security, guardrails, token optimization, and concurrency fundamentals.
-- **Week 3/**: (Upcoming)
+## Weekly Documentation
 
-For  topic explanations and PDF study materials, check the README inside the respective week folder.
+- [Week 1 – Learning Notes](Week%201/README.md)
+- [Week 2 – Learning Notes](Week%202/README.md)
+
+## Repository Contents
+
+Each weekly folder contains:
+- README.md – Overview of topics covered.
+- PDF – Detailed learning notes and study material.
+
+## Objective
+
+To maintain organized documentation of technical knowledge, practical learning, and progress throughout the training program.
