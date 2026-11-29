@@ -1,4 +1,4 @@
-# Sprint 1 - Core Learnings & Notes
+# WEEK 1 - Core Learnings & Notes
 
 This section contains my notes on the 11 topics studied during Sprint 1:
 
